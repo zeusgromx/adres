@@ -48,6 +48,17 @@ eşleştirmek, tekrar eden müşterileri bulmak ya da formu otomatik doldurmak k
 npm install turkish-address-parser
 ```
 
+> **Not:** Paket henüz npm'de yayınlanmadı ([#6](https://github.com/zeusgromx/turkish-address-parser/issues/6)). Yayınlanana kadar kaynaktan derleyip kullanabilirsin:
+>
+> ```bash
+> git clone https://github.com/zeusgromx/turkish-address-parser.git
+> cd turkish-address-parser
+> npm install && npm run build
+> npm link
+> ```
+>
+> Sonra kendi projende `npm link turkish-address-parser` ile bağlayabilirsin.
+
 Node 20+, Deno, Bun ve tarayıcılarda çalışır. Hiçbir bağımlılığı yoktur ve adres
 hiçbir yere gönderilmez.
 
